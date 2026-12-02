@@ -1,0 +1,23 @@
+{
+  "filename": "Didactique_et_methodologie_du_FOS.pptx",
+  "bytes": 27955498,
+  "sha256": "2c2e166a39265c99a027e1ec52e1e9fe25d34638abb6000542242447961dfddc",
+  "parts": [
+    {
+      "path": "Didactique_et_methodologie_du_FOS.pptx.part1",
+      "bytes": 8000000
+    },
+    {
+      "path": "Didactique_et_methodologie_du_FOS.pptx.part2",
+      "bytes": 8000000
+    },
+    {
+      "path": "Didactique_et_methodologie_du_FOS.pptx.part3",
+      "bytes": 8000000
+    },
+    {
+      "path": "Didactique_et_methodologie_du_FOS.pptx.part4",
+      "bytes": 3955498
+    }
+  ]
+}

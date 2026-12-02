@@ -2,6 +2,7 @@ import albums from './archive-data.json';
 import { copy, type Language } from './copy';
 import { bindPageSwipes } from './page-swipes';
 import { archiveResources } from './archive-resources';
+import {materialImageSize} from './material-images';
 
 type AlbumId = keyof typeof albums;
 const albumIds = Object.keys(albums) as AlbumId[];
@@ -70,11 +71,14 @@ export function createArchive(canOpen: () => boolean) {
     const album = albums[active as AlbumId];
     const photo = album.photos[index];
     const src = archivePath + photo.image;
+    const [width,height]=materialImageSize('archivo/'+photo.image);
+    frame.style.aspectRatio=`${width}/${height}`;frame.style.width=`min(100%, ${Math.round(650*width/height)}px)`;
+    frame.style.setProperty('--photo-ratio',String(width/height));
     title.textContent = album.title[language];
     caption.textContent = photo.title[language];
     position.textContent = `${index + 1} / ${album.photos.length}`;
     if (openImage.getAttribute('href') !== src) {
-      const image = new Image();
+      const image = new Image(width,height);
       image.draggable = false;
       pendingImage = image;
       image.decoding = 'async';
@@ -143,7 +147,7 @@ export function createArchive(canOpen: () => boolean) {
       pendingImage = undefined;
       delete frame.dataset.loading;
       frame.removeAttribute('aria-busy');
-      if (!['#informe','#secundaria','#unate','#practica-bspa','#practica-turismo'].includes(hash)) {
+      if (!['#informe','#secundaria','#unate','#jornada-tucuman','#proyecto-cintas','#practica-bspa','#practica-turismo'].includes(hash)) {
         journey.classList.remove('is-reading');
         stage.inert = progress.inert = false;
         window.scrollTo(0, originY);

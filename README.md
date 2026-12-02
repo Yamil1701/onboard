@@ -119,3 +119,10 @@ Los dos QR recibidos como Wordwall y video apuntan a la misma URL de YouTube. Se
 El lector del informe abre con cuatro diapositivas generales en español/francés: punto de partida, decisiones didácticas, ajustes en el aula y aprendizajes de la práctica. No se centran en las anécdotas personales. Después de la cuarta se ofrece el PDF íntegro; el acceso «Informe completo» también permite saltar el resumen. El PDF original conserva sus diez páginas y se carga recién al elegir leerlo. La página 1 permite volver a la última diapositiva; las demás páginas conservan zoom y deslizamiento. Los renders cancelados no pueden reemplazar una síntesis ni el documento de Secundaria.
 
 `src/report-summary.ts` contiene la síntesis bilingüe; `src/secondary-document.json`, el relato para lectura; y `public/materiales/secundaria/Estrada_Las_practicas_docentes.docx`, el archivo original sin modificar.
+
+
+### Formación y proyectos
+
+La segunda hoja del portadocumentos reúne la I Jornada Nacional de Estudiantes de Francés de Tucumán (octubre de 2026): trabajo completo sobre NAP, lectura web de las diez diapositivas de FOS y, después, video de Drive cargado a pedido. Los Word y PowerPoint originales se conservan para descargar. Los tres clips incluidos en el PPT reutilizan los mismos testimonios originales ya optimizados; no hay reproducción automática.
+
+El proyecto institucional de cintas presenta únicamente una síntesis, los créditos de Cyntia Valeria Rico y los diseños extraídos del anexo. Su documento completo no se publica. El vocabulario ilustrado agrega las láminas de frutas, verduras y bebidas; las dimensiones reservadas evitan saltos mientras cargan. Las cuatro experiencias comparten la referencia a las estaciones 1 y 4, y UNATE acredita a Esteban Jara Vargas.

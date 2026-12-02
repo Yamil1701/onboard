@@ -196,6 +196,27 @@
           "ar": "Productos lácteos",
           "fr": "Produits laitiers"
         }
+      },
+      {
+        "image": "vocabulario/frutas.jpg",
+        "title": {
+          "ar": "Frutas",
+          "fr": "Les fruits"
+        }
+      },
+      {
+        "image": "vocabulario/verduras.jpg",
+        "title": {
+          "ar": "Verduras y hortalizas · L’œuf: huevo, alimento de origen animal",
+          "fr": "Les légumes · L’œuf est un aliment d’origine animale"
+        }
+      },
+      {
+        "image": "vocabulario/bebidas.jpg",
+        "title": {
+          "ar": "Bebidas",
+          "fr": "Les boissons"
+        }
       }
     ]
   },
